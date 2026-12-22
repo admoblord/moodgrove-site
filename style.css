@@ -1,0 +1,32 @@
+:root { --ink: #231b35; --soft: #5d5470; --violet: #7b5cff; --pink: #ff6b9d; --card: rgba(255, 255, 255, 0.82); }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: #f7f3ff;
+  background-image: radial-gradient(circle at 10% 0%, #ffd6e8 0, transparent 45%), radial-gradient(circle at 90% 10%, #ddd3ff 0, transparent 45%), radial-gradient(circle at 50% 100%, #d4f3ec 0, transparent 50%);
+  background-attachment: fixed;
+}
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+header { text-align: center; margin-bottom: 28px; }
+.logo { font-size: 44px; }
+.brand { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 6px; }
+h1 em, .grad { font-style: normal; background: linear-gradient(90deg, var(--violet), var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { font-size: 21px; margin: 28px 0 8px; }
+.sub { color: var(--soft); margin: 0; }
+.card { background: var(--card); border-radius: 22px; padding: 22px 24px; box-shadow: 0 8px 30px rgba(80, 50, 140, 0.08); margin-bottom: 18px; }
+.card h2:first-child { margin-top: 0; }
+a { color: var(--violet); font-weight: 600; }
+ul { padding-left: 22px; margin: 8px 0; }
+li { margin: 4px 0; }
+.button { display: inline-block; background: linear-gradient(90deg, var(--violet), var(--pink)); color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 700; margin: 6px 4px; }
+.links { text-align: center; margin-top: 28px; color: var(--soft); font-size: 15px; }
+.links a { margin: 0 8px; }
+.muted { color: var(--soft); font-size: 15px; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f1ecff; --soft: #b9b0cf; --card: rgba(36, 28, 58, 0.86); }
+  body { background: #151022; background-image: radial-gradient(circle at 10% 0%, #3b1f4a 0, transparent 45%), radial-gradient(circle at 90% 10%, #2a2457 0, transparent 45%), radial-gradient(circle at 50% 100%, #123b3a 0, transparent 50%); }
+  a { color: #b4a2ff; }
+}
